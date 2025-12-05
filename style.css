@@ -1,0 +1,519 @@
+body {
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header h1 {
+    text-align: center;
+    font-weight: 900;
+    font-size: 80px;
+    background: linear-gradient(135deg, #5335cf 0%, #de005e 25%, #f66e48 50%, #de005e 75%, #5335cf 100%);
+    background-size: 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: run 10s linear infinite;
+}
+
+@keyframes run {
+    100% { 
+        background-position: 400%; 
+    }
+}
+
+.menus {
+    width: 100%;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(25px);
+    z-index: 999;
+    box-shadow: 0 0 10px #de005e;
+}
+
+.menus nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menus nav ul li a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    color: whitesmoke;
+    width: max-content;
+    position: relative;
+    transition: transform 0.3s ease-in;
+}
+
+.menus nav ul li a::before{
+    width: 100%;
+    position: absolute;
+    left: 0;
+    bottom: -10%;
+    height: 2px;
+    content: "";
+    background: #de005e;
+
+}
+
+.menus nav ul li a:hover{
+    background: linear-gradient(135deg,  #de005e, #f66e48,#5335cf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.menus nav ul li a:hover::after{
+    
+    width: 100%;
+    position: absolute;
+    left: 0;
+    bottom: -10%;
+    height: 2px;
+    content: "";
+    background: whitesmoke;
+    transform: scale(1.2);
+}
+
+.bgimage {
+    position: relative;
+    height: 300px; 
+    
+}
+
+.bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    object-position: center; 
+    border: 2px solid #de005e;
+    border-radius: 5px;
+}
+
+
+.txt1 {
+    position: absolute;
+    top: 5%;
+    right: 15%;
+    color: white;
+}
+
+.p1 p {
+    font-family: "Press Start 2P";
+    animation: flip 2s ease-in-out infinite;
+    font-size: 15px;
+    padding: 0;
+}
+
+@keyframes flip {
+    50% {
+        transform: rotateY(180deg);
+        background: linear-gradient(135deg, #f66e48, #5335cf, #de005e);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    70% {
+        background: linear-gradient(135deg, #de005e, #5335cf, #f66e48);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    100%{
+        background: white;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+
+.p2 p {
+    margin-top: 10px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.p3 p {
+    color: black;
+    font-weight: 600;
+}
+
+.myproject{
+    text-align: center;
+    margin: 10%;
+    background-size: 100%;
+    position: relative;
+}
+.myproject .bulb img{
+    background-color: transparent;
+    width: 20%;
+    object-fit: cover;
+    
+}
+
+.light{
+    animation: light;
+    animation-timeline: view();
+    
+}
+@keyframes light{
+    from{
+        filter: drop-shadow(0 0 0 yellow);
+    }
+    to{
+        filter: drop-shadow(1px 0 20px yellow);
+    }
+}
+
+.myproject .gear img{
+    width: 10%;
+    margin-top: -19.6%;
+    position: absolute;
+    margin-left: -5.1%; 
+}
+
+.rotate{
+    animation: rotate;
+    animation-timeline: view();
+}
+@keyframes rotate {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+
+     from{
+        filter: drop-shadow(0 0 0 yellow);
+    }
+    to{
+        filter: drop-shadow(0 0 1px rgb(255, 162, 0));
+    }
+}
+
+.myproject .my_project{
+    color: white;
+    font-size: 20px;
+}
+
+.content1 {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.box {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 40px;
+    position: relative;
+    z-index: 10;
+    justify-content: center;
+}
+
+.img-item {
+    position: relative;
+    border: 1px solid #de005e;
+    border-radius: 15px;
+    width: 375px;
+    background-color: rgb(24, 23, 23);
+    padding: 15px;
+    overflow: hidden;
+}
+
+.img-item a img {
+    width: 100%;
+    height: 200px;
+    border-radius: 7px;
+    object-fit: cover;
+    transition: transform 0.3s ease-in;
+    box-shadow: 0 0 10pc #de005e;
+}
+
+.img-item a img:hover {
+    transform: scale(1.1); 
+    box-shadow: 0 0 15px #de005e;
+}
+
+.netlog a img{
+    width: 30px;
+    height: 30px;
+    margin-left: 80%;
+    object-fit: cover;
+    background-color: none;
+    border-radius: 50%;
+}
+
+.txt {
+    margin-top: 15px;
+    color: white;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+
+.text-section{
+    display: flex;
+    position: absolute;
+    gap: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    height: 0.1%;
+}
+
+.show{
+    animation: appear both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 100vh;
+}
+
+@keyframes appear {
+    0%{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.txt{
+    width: 375px;
+    height: 200px;;
+    border-radius: 7px;
+}
+
+.text-section .txt {
+    color: white;
+    font-size: 18px;
+    margin-top: 18%;
+    line-height: 1.5;
+    
+}
+
+hr{
+    margin-top: 10%;
+}
+
+.me{
+    margin-top: 10%;
+    margin-left: 10%;
+}
+
+.aboutme .head{
+    color: white;
+}
+
+.aboutme .head h2{
+    font-size: 50px;
+    font-weight: 500;
+    text-shadow: 0 0 10px yellow;
+}
+
+.me .aboutme p{
+    font-size: 23px;
+    margin-top: -2%;
+}
+
+.aboutme .head p{
+    top: 50%;
+}
+
+.aboutme img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50px;
+    margin-top: 5%;
+}
+
+.me .aboutme .name p{
+    color: white;
+    margin-left: 10%; 
+    margin-top: -8%;
+    font-size: 20px;
+    text-shadow: 0 0 10px whitesmoke;
+    object-fit: cover;
+}
+
+.mypics {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    margin-top: 20%;
+}
+.mypics img {
+    position: absolute;
+    width: 200px;
+    border: 2px solid #de005e;
+    border-radius: 5px;
+    margin-left: -5%;
+}
+
+.mypic1 {
+    top: 0%;
+    left: 36%;
+}
+
+.mypic2 {
+    top: 0%;
+    left: 17.5%;
+}
+
+.mypic3 {
+    top: 0%;
+    left: 54.5%;
+    object-fit: cover;
+    height: 24%;
+}
+
+.mypic4 {
+    top: 24%;
+    left: 17.5%;
+}
+
+.mypic5 {
+    top: 26%;
+    left: 54.5%;
+}
+
+.mypic6 {
+    top: 50.5%;
+    left: 17.5%;;
+}
+.mypic7 {
+    top: 46%;
+    left: 36%;
+    height: 24%;
+    object-fit: cover;
+}
+
+.mypic8 {
+    top: 72%;
+    left: 36%;
+}
+
+.mypic9 {
+    top: 63%;
+    left: 54.5%;
+    object-fit: cover;
+    height: 27%;
+}
+
+.mypic10 {
+    top: 92%;
+    left: 54.5%;
+    object-fit: cover;
+    height: 27%;
+}
+
+.mypic11 {
+    top: 96.5%;
+    left: 17.5%;
+}
+
+.mypic12 {
+    top: 93%;
+    left: 36%;
+    height: 26%;
+    object-fit: cover;
+}
+
+.aboutmetxt .first{
+    color: white;
+    margin-left: 5%;
+    margin-top: 15%;
+    padding: 0;
+}
+.aboutmetxt .first p{
+    font-size: 20px;
+}
+
+.pie img{
+    width: 60%;
+    object-fit: cover;
+    margin-top: 10%;
+    margin-left: 20%;
+}
+
+.aboutmetxt hr{
+    width: 90%;
+    color: #de005e;
+    margin-left: -1%;
+}
+
+.randomfacts img{
+    width: 40%;
+    margin-left: 50%;
+    object-fit: cover;
+}
+
+.slide{
+    animation: side both;
+    animation-timeline: view();
+    animation-range: entry 20% cover 100vh;
+}
+
+@keyframes side {
+    0%{
+        opacity: 0;
+        transform: translateX(0);
+    }
+    100%{
+        opacity: 2;
+        transform: translateX(-200px);
+    }
+}
+
+.randomfacts h3{
+    color: white;
+    margin-top: -35%;  
+    font-size: 30px; 
+    text-shadow: 0 0 20px #5335cf;
+}
+.randomfacts p{
+    color: white;
+    font-size: 20px;
+}
+
+.footer{
+    margin-top: 20%;
+    background: #de005e;
+    font-size: 10px;
+    padding: 20px;
+}
+
+.footer img{
+    width: 30px;
+    margin-left: 80%;
+    position: relative;
+    display: flex;
+    background-color: transparent;
+}
+
+.footer .facebook:hover{
+    box-shadow: 0 0 20px #5335cf;
+}
+
+.footer .tiktok{
+    margin-left: 81%;
+    margin-top: -2.5%;
+    position: absolute;
+    background-color: none;
+}
+
+.footer .tiktok:hover{
+    box-shadow: 0 0 20px #5335cf;
+}
+
+.footer p{
+    color: white;  
+    font-size: 15px;
+}
